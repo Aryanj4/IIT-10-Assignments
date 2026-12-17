@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Infotech | Admission</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="navbar navbar-dark w-100 py-3" style="background-color: #16355b;">
+            <div
+                class="container-fluid w-100 flex-grow-1 d-flex flex-nowrap align-items-center justify-content-between px-4 px-lg-5">
+                <a class="navbar-brand d-flex align-items-center gap-3 m-0 p-0" href="#">
+                    <span
+                        class="rounded-circle bg-warning text-dark fw-bold fs-5 d-flex align-items-center justify-content-center flex-shrink-0"
+                        style="width: 40px; height: 40px;">S</span>
+                    <div class="d-flex flex-column lh-sm">
+                        <span class="fw-bold fs-5 text-white">Sunbeam Infotech</span>
+                        <span class="text-white-50" style="font-size: 0.72rem;">Empowering Careers Through
+                            Technology</span>
+                    </div>
+                </a>
+                <ul class="nav flex-row flex-nowrap ms-auto justify-content-end gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link text-white active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#courses">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#admission">Admission</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <div
+            class="front_image d-flex flex-column justify-content-center align-items-center text-center text-white px-3">
+            <h1 class="display-5 fw-bold mb-3">Welcome to Sunbeam Infotech</h1>
+            <p class="fs-6 mb-4" style="max-width: 640px;">
+                Build your future with quality education, expert faculty, industry-oriented training and excellent
+                career opportunities.
+            </p>
+            <a href="#admission" class="btn btn-warning fw-semibold px-4 py-2 text-dark">Apply for Admission</a>
+        </div>
+
+        <div id="courses" class="courses">
+            <div class="course_heading" style="text-align: center;">
+                <h2 style="color: #16355b;">Our Courses</h2>
+                <p style="color: black;">Explore our professional training programs and career-oriented courses.</p>
+            </div>
+            <div class="subject">
+                <div class="cdac text-center">
+                    <div class="mb-2 mt-2">💻</div>
+                    <h5 style="color: #16355b;">CDAC Courses</h5>
+                    <p style="color: black;">Professional postgraduate diploma programs designed to develop advanced IT skills and prepare
+                        students for careers in the software industry.</p>
+                </div>
+                <div class="intern text-center">
+                    <div class="mb-2 mt-2">🎓</div>
+                    <h5 style="color: #16355b;">Internship Courses</h5>
+                    <p style="color: black;">Gain practical industry experience through hands-on projects, technical training and real-world
+                        application development.
+                    </p>
+                </div>
+                <div class="modular text-center">
+                    <div class="mb-2 mt-2">📚</div>
+                    <h5 style="color: #16355b;">Modular Courses</h5>
+                    <p style="color: black;">Learn specific technologies and programming skills through short-term, focused training programs
+                        designed for professional development.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <section id="admission" class="w-100 py-5 px-3" style="background-color: #edf3fa; border-radius: 10px;">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold mb-2" style="color: #16355b;">Admission Enquiry</h2>
+                <p class="text-secondary mb-0">Fill out the form below to enquire about admissions.</p>
+            </div>
+            <div class="bg-white rounded-3 shadow p-4 p-md-5 mx-auto" style="max-width: 560px;">
+                <form>
+                    <div class="mb-3">
+                        <label for="fullName" class="form-label fw-semibold" style="color: #16355b;">Full Name</label>
+                        <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-semibold" style="color: #16355b;">Email Address</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="phone" class="form-label fw-semibold" style="color: #16355b;">Phone Number</label>
+                        <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="course" class="form-label fw-semibold" style="color: #16355b;">Select Course</label>
+                        <select class="form-select" id="course" required>
+                            <option value="" selected disabled>-- Select a Course --</option>
+                            <option value="cdac">CDAC Courses</option>
+                            <option value="internship">Internship Courses</option>
+                            <option value="modular">Modular Courses</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <label for="address" class="form-label fw-semibold" style="color: #16355b;">Address</label>
+                        <textarea class="form-control" id="address" rows="3" placeholder="Enter your address" required></textarea>
+                    </div>
+                    <button type="submit" class="btn w-100 py-2 fw-semibold text-white border-0"
+                        style="background-color: #16355b;">Submit Enquiry</button>
+                </form>
+            </div>
+        </section>
+
+        <footer id="contact" class="w-100 text-white text-center" style="background-color: #16355b;">
+            <div class="py-4 px-3">
+                <h5 class="fw-bold mb-2">Sunbeam Infotech</h5>
+                <p class="small mb-1" style="color: #dce4ee;">Address: Pune, Maharashtra, India</p>
+                <p class="small mb-1" style="color: #dce4ee;">Email: info@sunbeaminfo.in</p>
+                <p class="small mb-0" style="color: #dce4ee;">Phone: +91 20 2440 3095</p>
+            </div>
+            <div class="py-3 px-3" style="border-top: 1px solid rgba(255, 255, 255, 0.15);">
+                <p class="small mb-0" style="color: #dce4ee;">&copy; 2026 Sunbeam Infotech. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
