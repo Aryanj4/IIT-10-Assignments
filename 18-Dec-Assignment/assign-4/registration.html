@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Infotech | Registration</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <nav class="navbar navbar-dark w-100 py-3 site-navbar">
+            <div class="container-fluid w-100 d-flex flex-wrap align-items-center justify-content-between gap-3 px-4 px-lg-5">
+                <a class="navbar-brand d-flex align-items-center gap-3 m-0 p-0" href="index.html">
+                    <span class="rounded-circle bg-warning text-dark fw-bold fs-5 d-flex align-items-center justify-content-center flex-shrink-0"
+                        style="width: 40px; height: 40px;">S</span>
+                    <div class="d-flex flex-column lh-sm">
+                        <span class="fw-bold fs-5 text-white">Sunbeam Infotech</span>
+                        <span class="text-white-50" style="font-size: 0.72rem;">Empowering Careers Through Technology</span>
+                    </div>
+                </a>
+                <ul class="nav flex-row flex-wrap align-items-center gap-1">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admission.html">Admission</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a class="nav-link" href="login.html">Login</a></li>
+                    <li class="nav-item"><a class="btn btn-warning btn-sm fw-semibold text-dark px-3" href="registration.html">Register</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="auth-section">
+            <div class="auth-card">
+                <div class="text-center mb-4">
+                    <h3 class="section-title mb-1">Create Account</h3>
+                    <p class="text-secondary small mb-0">Register to get started with Sunbeam Infotech</p>
+                </div>
+                <form action="login.html">
+                    <div class="mb-3">
+                        <label for="regName" class="form-label fw-semibold" style="color: #16355b;">Full Name</label>
+                        <input type="text" class="form-control" id="regName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regEmail" class="form-label fw-semibold" style="color: #16355b;">Email Address</label>
+                        <input type="email" class="form-control" id="regEmail" placeholder="Enter your email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPhone" class="form-label fw-semibold" style="color: #16355b;">Phone Number</label>
+                        <input type="tel" class="form-control" id="regPhone" placeholder="Enter your phone number" value="+91 " required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPassword" class="form-label fw-semibold" style="color: #16355b;">Password</label>
+                        <input type="password" class="form-control" id="regPassword" placeholder="Create a password" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="regConfirmPassword" class="form-label fw-semibold" style="color: #16355b;">Confirm Password</label>
+                        <input type="password" class="form-control" id="regConfirmPassword" placeholder="Confirm your password" required>
+                    </div>
+                    <button type="submit" class="btn btn-sunbeam w-100 mb-3">Register</button>
+                </form>
+                <div class="text-center small">
+                    <p class="mb-0 text-secondary">
+                        Already have an account? <a href="login.html" class="fw-semibold text-decoration-none" style="color: #16355b;">Login</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer w-100 text-white">
+            <div class="mx-auto py-4 px-4" style="max-width: 1140px;">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <h5 class="fw-bold mb-2">Sunbeam Infotech</h5>
+                        <p class="small mb-0" style="color: #dce4ee;">
+                            Sunbeam Institute of Information Technology — Authorized C-DAC Training Centre bridging academia and the IT industry across Pune and Karad.
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <h6 class="fw-bold text-warning mb-2">Quick Links</h6>
+                        <ul class="list-unstyled small mb-0 d-flex flex-column gap-1">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="courses.html">Courses</a></li>
+                            <li><a href="admission.html">Admission</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="login.html">Student Login</a> / <a href="registration.html">Register</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h6 class="fw-bold text-warning mb-2">Contact Info</h6>
+                        <p class="small mb-1" style="color: #dce4ee;">Hinjawadi Phase 2 &amp; Market Yard, Pune | Karad</p>
+                        <p class="small mb-1" style="color: #dce4ee;">Email: siit@sunbeaminfo.com</p>
+                        <p class="small mb-0" style="color: #dce4ee;">Phone: +91 82828 29805 / +91 82828 29806</p>
+                    </div>
+                </div>
+            </div>
+            <div class="py-3 px-3 text-center" style="border-top: 1px solid rgba(255, 255, 255, 0.15);">
+                <p class="small mb-0" style="color: #dce4ee;">&copy; 2026 Sunbeam Institute of Information Technology. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

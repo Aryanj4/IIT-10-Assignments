@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="data.js"></script>
+    <script>
+        // all records
+        console.log(students);
+
+        // only name, email and course using map()
+        const studentDetails = students.map(student => ({
+            name: student.name,
+            email: student.email,
+            course: student.course
+        }));
+        console.log(studentDetails);
+
+        // students enrolled in mern stack using filter()
+        const mernStudents = students.filter(student => student.course === 'MERN Stack')
+        console.log(mernStudents)
+
+        //marks > 75
+        const marks = students.filter(student => student.marks > 75)
+        console.log(marks)
+
+        //student with id = 3
+        console.log(students.find(student => student.id === 3))
+
+        // sort in descending by marks
+        const sortByMarks = students.sort((a,b) => b.marks - a.marks)
+        console.log(sortByMarks)
+
+        //uppercase name display
+        const upper = students.map(student => student.name.toUpperCase())
+        console.log(upper)
+    </script>
+</body>
+</html>

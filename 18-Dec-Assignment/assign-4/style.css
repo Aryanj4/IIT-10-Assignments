@@ -1,0 +1,541 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0F172A;
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.container {
+    background-color: white;
+    min-height: 100vh;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Shared Navbar */
+.site-navbar {
+    background-color: #16355b;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.site-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+    font-weight: 500;
+    padding: 0.45rem 0.85rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.site-navbar .nav-link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.site-navbar .nav-link.active {
+    color: #ffc107;
+    font-weight: 600;
+}
+
+/* Shared Page Hero (Inner Pages) */
+.page-hero {
+    background: linear-gradient(135deg, #16355b 0%, #23368c 100%);
+    color: #ffffff;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.page-hero p {
+    color: #dce4ee;
+    max-width: 720px;
+    margin: 0.75rem auto 0;
+}
+
+/* Home Page */
+.front_image {
+    background: linear-gradient(rgba(15, 35, 62, 0.72), rgba(15, 35, 62, 0.72)), url("campus.jpg") center/cover no-repeat;
+    width: 100%;
+    min-height: 75vh;
+}
+
+.courses {
+    background-color: #F4F7FB;
+    width: 100%;
+    padding: 3.5rem 2rem;
+    gap: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.subject {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 1rem 0;
+    justify-content: space-evenly;
+}
+
+.cdac, .intern, .modular {
+    min-height: 240px;
+    flex: 1 1 280px;
+    max-width: 360px;
+    box-shadow: 0 6px 18px rgba(22, 53, 91, 0.08), 0 4px 0 rgba(217, 98, 33, 0.85);
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 1.75rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.home-highlights {
+    background-color: #16355b;
+    color: #ffffff;
+    padding: 3rem 2rem;
+}
+
+.highlight-box {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    height: 100%;
+}
+
+.form-control,
+.form-select {
+    color: #0f172a;
+    background-color: #F4F7FB;
+}
+
+/* About Us Page */
+.about_us {
+    background: linear-gradient(135deg, #16355b 0%, #23368c 100%);
+    color: #ffffff;
+    min-height: 44vh;
+    padding: 4rem 2rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.about_us h3 {
+    color: #ffc107;
+    letter-spacing: 2px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.about_us p {
+    color: #dce4ee;
+    max-width: 680px;
+    font-size: 1.05rem;
+}
+
+.icons {
+    background-color: #1E293B;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 2.5rem 2rem;
+    justify-content: center;
+}
+
+.watch, .people, .book, .medal {
+    background-color: #0F172A;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    min-height: 160px;
+    padding: 1.75rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex: 1 1 210px;
+    max-width: 265px;
+}
+
+.watch h2, .people h2, .book h2, .medal h2 {
+    color: #38BDF8;
+}
+
+.watch p, .people p, .book p, .medal p {
+    color: #94A3B8;
+    margin-bottom: 0;
+    text-transform: capitalize;
+}
+
+.miss_visi {
+    background-color: #0F172A;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 3rem 2rem 1rem;
+    justify-content: center;
+    width: 100%;
+}
+
+.mission, .vision {
+    background-color: #121E3E;
+    border: 1px solid #263B6A;
+    flex: 1 1 360px;
+    max-width: 554px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.mission h3, .vision h3 {
+    color: #FFFFFF;
+}
+
+.mission p, .vision p {
+    color: #CBD5E1;
+    line-height: 1.65;
+    margin-bottom: 0;
+}
+
+.our_story,
+.what_different {
+    background-color: #0F172A;
+    width: 100%;
+    padding: 3rem 2rem;
+}
+
+.what_different {
+    padding-bottom: 4rem;
+}
+
+.story_inner,
+.different_inner {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.story_heading,
+.different_heading {
+    color: #FFFFFF;
+    border-left: 4px solid #2563EB;
+    padding-left: 0.75rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.story_card,
+.diff_card {
+    background-color: #1E293B;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 2rem;
+}
+
+.story_card p {
+    color: #94A3B8;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+.different_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.diff_card {
+    padding: 1.75rem;
+}
+
+.diff_icon {
+    font-size: 1.6rem;
+    line-height: 1;
+    margin-bottom: 0.85rem;
+}
+
+.diff_card h4 {
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+}
+
+.diff_card p {
+    color: #94A3B8;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Courses, Admission & Contact Pages */
+.section-light {
+    background-color: #F4F7FB;
+    padding: 3.5rem 2rem;
+}
+
+.section-white {
+    background-color: #ffffff;
+    padding: 3.5rem 2rem;
+}
+
+.section-soft {
+    background-color: #edf3fa;
+    padding: 3.5rem 2rem;
+}
+
+.section-title {
+    color: #16355b;
+    font-weight: 700;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #16355b;
+    border-radius: 10px;
+    padding: 1.75rem;
+    height: 100%;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info-card.accent-orange {
+    border-top-color: #d96221;
+}
+
+.course-badge {
+    display: inline-block;
+    background-color: #e8f0fe;
+    color: #16355b;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.step-card {
+    background-color: #ffffff;
+    border: 1px solid #dbe5f1;
+    border-radius: 10px;
+    padding: 1.5rem;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(22, 53, 91, 0.05);
+}
+
+.step-number {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #16355b;
+    color: #ffc107;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.85rem;
+}
+
+/* Auth Pages (Login & Registration) */
+.auth-section {
+    background: linear-gradient(135deg, #edf3fa 0%, #dbe7f6 100%);
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+}
+
+.auth-card {
+    background-color: #ffffff;
+    color: #0f172a;
+    width: 100%;
+    max-width: 450px;
+    padding: 2.25rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(22, 53, 91, 0.12);
+    border-top: 5px solid #16355b;
+}
+
+.auth-card .form-control {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+}
+
+.btn-sunbeam {
+    background-color: #16355b;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    padding: 0.65rem 1.25rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-sunbeam:hover {
+    background-color: #23368c;
+    color: #ffffff;
+}
+
+/* Shared Footer */
+.site-footer {
+    background-color: #16355b;
+    color: #ffffff;
+    margin-top: auto;
+}
+
+.site-footer a {
+    color: #dce4ee;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #ffc107;
+    text-decoration: underline;
+}
+
+
+/* Courses, Admission & Contact Pages */
+.section-light {
+    background-color: #F4F7FB;
+    padding: 3.5rem 2rem;
+}
+
+.section-white {
+    background-color: #ffffff;
+    padding: 3.5rem 2rem;
+}
+
+.section-soft {
+    background-color: #edf3fa;
+    padding: 3.5rem 2rem;
+}
+
+.section-title {
+    color: #16355b;
+    font-weight: 700;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #16355b;
+    border-radius: 10px;
+    padding: 1.75rem;
+    height: 100%;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info-card.accent-orange {
+    border-top-color: #d96221;
+}
+
+.course-badge {
+    display: inline-block;
+    background-color: #e8f0fe;
+    color: #16355b;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.step-card {
+    background-color: #ffffff;
+    border: 1px solid #dbe5f1;
+    border-radius: 10px;
+    padding: 1.5rem;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(22, 53, 91, 0.05);
+}
+
+.step-number {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #16355b;
+    color: #ffc107;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.85rem;
+}
+
+/* Auth Pages (Login & Registration) */
+.auth-section {
+    background: linear-gradient(135deg, #edf3fa 0%, #dbe7f6 100%);
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+}
+
+.auth-card {
+    background-color: #ffffff;
+    color: #0f172a;
+    width: 100%;
+    max-width: 450px;
+    padding: 2.25rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(22, 53, 91, 0.12);
+    border-top: 5px solid #16355b;
+}
+
+.auth-card .form-control {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+}
+
+.btn-sunbeam {
+    background-color: #16355b;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    padding: 0.65rem 1.25rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-sunbeam:hover {
+    background-color: #23368c;
+    color: #ffffff;
+}
+
+/* Shared Footer */
+.site-footer {
+    background-color: #16355b;
+    color: #ffffff;
+    margin-top: auto;
+}
+
+.site-footer a {
+    color: #dce4ee;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #ffc107;
+    text-decoration: underline;
+}
