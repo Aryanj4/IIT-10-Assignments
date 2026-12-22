@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #e7f1fd;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #edf4ff;
+}
+
+.counter-card {
+    max-width: 900px;
+    padding: 48px;
+    border: 1px solid #dce7f8;
+    border-radius: 24px;
+    background-color: #fff;
+    box-shadow: 0 16px 40px rgba(39, 78, 133, 0.15);
+}
+
+.counter-title {
+    color: #17243b;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.calculator-icon {
+    color: #1769d2;
+}
+
+.counter-display {
+    padding: 24px;
+    border-radius: 18px;
+    background-color: #f0f1f4;
+    color: #111;
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.counter-card .btn {
+    font-weight: 600;
+}
+
+.value-card {
+    height: 100%;
+    padding: 20px 10px;
+    border: 1px solid #dce5f3;
+    border-radius: 16px;
+    background-color: #fff;
+    box-shadow: 0 8px 18px rgba(39, 78, 133, 0.08);
+}
+
+.value-number {
+    margin-bottom: 4px;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.positive {
+    color: #198038;
+}
+
+.negative {
+    color: #c62828;
+}
+
+.zero {
+    color: #111;
+}
+
+@media (max-width: 575.98px) {
+    .counter-card {
+        padding: 24px 18px;
+    }
+
+    .counter-title {
+        font-size: 1.75rem;
+    }
+
+    .counter-display {
+        padding: 18px;
+        font-size: 4rem;
+    }
+}
