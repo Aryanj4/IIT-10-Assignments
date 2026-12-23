@@ -28,11 +28,7 @@ function addTask() {
     deleteButton.className = 'btn btn-delete';
     deleteButton.setAttribute('aria-label', 'Delete ' + taskText + ' task');
     deleteButton.setAttribute('onclick', 'deleteTask(this)');
-
-    var deleteIcon = document.createElement('i');
-    deleteIcon.className = 'bi bi-trash3';
-    deleteIcon.setAttribute('aria-hidden', 'true');
-    deleteButton.appendChild(deleteIcon);
+    deleteButton.textContent = 'Delete';
 
     taskItem.appendChild(checkbox);
     taskItem.appendChild(label);

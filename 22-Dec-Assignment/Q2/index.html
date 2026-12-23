@@ -5,72 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>To-Do List</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main class="container py-5">
         <section class="todo-card mx-auto">
-            <h1 class="todo-title text-center">
-                <i class="bi bi-clipboard2-check" aria-hidden="true"></i>
-                To-Do List
-            </h1>
+            <h1 class="todo-title">To-Do List</h1>
 
-            <div class="row align-items-center mb-4">
+            <div class="row align-items-center mb-3">
                 <div class="col-12 col-sm-8 mb-3 mb-sm-0">
                     <label class="sr-only" for="task-input">Enter a task</label>
                     <input id="task-input" class="form-control task-input" type="text" placeholder="Enter a task...">
                 </div>
                 <div class="col-12 col-sm-4">
-                    <button class="btn btn-add btn-block" type="button" onclick="addTask()">
-                        <i class="bi bi-plus-lg" aria-hidden="true"></i> Add Task
-                    </button>
+                    <button class="btn btn-add btn-block" type="button" onclick="addTask()">Add Task</button>
                 </div>
             </div>
 
-            <div class="row mb-4">
-                <div class="col-12 col-sm-6 mb-3 mb-sm-0">
-                    <div class="task-stat total-stat">
-                        <i class="bi bi-list-ul" aria-hidden="true"></i>
-                        <span>Total Tasks: <strong id="total-count" aria-live="polite">4</strong></span>
-                    </div>
-                </div>
-                <div class="col-12 col-sm-6">
-                    <div class="task-stat completed-stat">
-                        <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
-                        <span>Completed: <strong id="completed-count" aria-live="polite">2</strong></span>
-                    </div>
-                </div>
+            <div class="task-summary" aria-live="polite">
+                <span><strong id="total-count">4</strong> tasks</span>
+                <span><strong id="completed-count">2</strong> completed</span>
             </div>
 
             <ul id="task-list" class="list-unstyled task-list">
                 <li class="task-item completed">
-                    <input id="task-html" class="task-checkbox" type="checkbox" checked onchange="updateTask(this)">
+                    <input id="task-html" class="task-checkbox" type="checkbox" onchange="updateTask(this)">
                     <label class="task-label" for="task-html">Learn HTML</label>
-                    <button class="btn btn-delete" type="button" aria-label="Delete Learn HTML task" onclick="deleteTask(this)">
-                        <i class="bi bi-trash3" aria-hidden="true"></i>
-                    </button>
+                    <button class="btn btn-delete" type="button" aria-label="Delete Learn HTML task" onclick="deleteTask(this)">Delete</button>
                 </li>
                 <li class="task-item completed">
-                    <input id="task-css" class="task-checkbox" type="checkbox" checked onchange="updateTask(this)">
+                    <input id="task-css" class="task-checkbox" type="checkbox" onchange="updateTask(this)">
                     <label class="task-label" for="task-css">Practice CSS</label>
-                    <button class="btn btn-delete" type="button" aria-label="Delete Practice CSS task" onclick="deleteTask(this)">
-                        <i class="bi bi-trash3" aria-hidden="true"></i>
-                    </button>
-                </li>
-                <li class="task-item">
-                    <input id="task-javascript" class="task-checkbox" type="checkbox" onchange="updateTask(this)">
-                    <label class="task-label" for="task-javascript">Build JavaScript Projects</label>
-                    <button class="btn btn-delete" type="button" aria-label="Delete Build JavaScript Projects task" onclick="deleteTask(this)">
-                        <i class="bi bi-trash3" aria-hidden="true"></i>
-                    </button>
-                </li>
-                <li class="task-item">
-                    <input id="task-dom" class="task-checkbox" type="checkbox" onchange="updateTask(this)">
-                    <label class="task-label" for="task-dom">Revise DOM Manipulation</label>
-                    <button class="btn btn-delete" type="button" aria-label="Delete Revise DOM Manipulation task" onclick="deleteTask(this)">
-                        <i class="bi bi-trash3" aria-hidden="true"></i>
-                    </button>
+                    <button class="btn btn-delete" type="button" aria-label="Delete Practice CSS task" onclick="deleteTask(this)">Delete</button>
                 </li>
             </ul>
         </section>
